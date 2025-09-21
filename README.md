@@ -1,2 +1,4 @@
 # 15.30-idk-gs
-PrivateFILES 
+No sdk btw :P
+
+enjoy skiddas
